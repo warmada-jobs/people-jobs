@@ -1,10 +1,10 @@
 # US HR & Recruiting Jobs
 
-Open HR and recruiting roles at US employers: 131 HR and recruiting roles at 97 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=people).** Last updated 2026-11-28.
+Open HR and recruiting roles at US employers: 132 HR and recruiting roles at 98 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=people).** Last updated 2026-11-29.
 
-All 131 are listed below. Browse the newest on [warmada.com/jobs/people](https://warmada.com/jobs/people?utm_source=github&utm_medium=list&utm_campaign=people).
+All 132 are listed below. Browse the newest on [warmada.com/jobs/people](https://warmada.com/jobs/people?utm_source=github&utm_medium=list&utm_campaign=people).
 
-**By city:** New York (31) · San Francisco (17) · Seattle (1) · Boston (4) · Austin (3) · Chicago (1) · Los Angeles (2) · Washington, DC (1) · Atlanta (5) · Dallas (2) · San Diego (1) · Remote (22) · Elsewhere in the US (41)
+**By city:** New York (31) · San Francisco (18) · Seattle (1) · Boston (4) · Austin (3) · Chicago (1) · Los Angeles (2) · Washington, DC (1) · Atlanta (5) · Dallas (2) · San Diego (1) · Remote (22) · Elsewhere in the US (41)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a HR and recruiting role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -46,7 +46,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Nourish](https://warmada.com/companies/nourish?utm_source=github&utm_medium=list&utm_campaign=people) | (Sr.) People Operations Associate | New York, NY or Remote | Nov 16 | [Apply](https://job-boards.greenhouse.io/usenourish/jobs/5483127008) · [Find the hiring manager](https://warmada.com/job/nourish-sr-people-operations-associate-c5aad13c-e1bd-4e74-aad5-7dbe4f48b859?utm_source=github&utm_medium=list&utm_campaign=people) |
 | Pinwheel | Sr. Technical Recruiter | New York, NY | Nov 16 | [Apply](https://job-boards.greenhouse.io/pinwheelapi/jobs/8203706003) · [Find the hiring manager](https://warmada.com/job/pinwheel-sr-technical-recruiter-60191a70-9e8a-47f9-85c0-06c5ca3fe26e?utm_source=github&utm_medium=list&utm_campaign=people) |
 
-## San Francisco (17)
+## San Francisco (18)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -56,6 +56,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Netic](https://warmada.com/companies/netic?utm_source=github&utm_medium=list&utm_campaign=people) | Technical Recruiter - New Grad | San Francisco | Nov 24 | [Apply](https://jobs.ashbyhq.com/netic/12588fb6-77c3-41fe-b1bf-56f05e00bd8c) · [Find the hiring manager](https://warmada.com/job/netic-technical-recruiter-new-grad-62ea4483-c9c0-4848-8dac-40414960f235?utm_source=github&utm_medium=list&utm_campaign=people) |
 | Tools for Humanity | People Operations Manager | San Francisco | Nov 23 | [Apply](https://jobs.ashbyhq.com/Tools%20for%20Humanity/f5f82811-a5ac-4f9d-9120-dee38ccc41b1) · [Find the hiring manager](https://warmada.com/job/tools-for-humanity-people-operations-manager-a0cdce56-4459-41bd-9c1c-4bd36fac875e?utm_source=github&utm_medium=list&utm_campaign=people) |
 | [Serval](https://warmada.com/companies/serval?utm_source=github&utm_medium=list&utm_campaign=people) | Recruiting Events Manager | San Francisco | Nov 20 | [Apply](https://jobs.ashbyhq.com/Serval/14da4187-b91a-4410-88cd-e067b2b1aebd) · [Find the hiring manager](https://warmada.com/job/serval-recruiting-events-manager-1e447ab6-2c68-4085-8d7d-abc4ca755822?utm_source=github&utm_medium=list&utm_campaign=people) |
+| Weekend | Senior HRBP | San Francisco | Nov 20 | [Apply](https://jobs.ashbyhq.com/weekend/3acce9ce-95a9-4eed-8a00-66beb3fe2400) · [Find the hiring manager](https://warmada.com/job/weekend-senior-hrbp-bbf8e629-413c-433f-a049-a0874fcd3e56?utm_source=github&utm_medium=list&utm_campaign=people) |
 | [Netic](https://warmada.com/companies/netic?utm_source=github&utm_medium=list&utm_campaign=people) | Technical Recruiter | San Francisco | Nov 20 | [Apply](https://jobs.ashbyhq.com/netic/95b62934-6c19-4e94-bd3e-fe587ad5acec) · [Find the hiring manager](https://warmada.com/job/netic-technical-recruiter-8e4e5990-78e1-4c97-bb80-831bb2b19cf0?utm_source=github&utm_medium=list&utm_campaign=people) |
 | [Sierra](https://warmada.com/companies/sierra?utm_source=github&utm_medium=list&utm_campaign=people) | People Operations | San Francisco, CA | Nov 20 | [Apply](https://jobs.ashbyhq.com/Sierra/48fb4d34-8622-45fc-9fca-f8f20b6d034a) · [Find the hiring manager](https://warmada.com/job/sierra-people-operations-1d866f87-4091-40a4-b403-b6821e31344b?utm_source=github&utm_medium=list&utm_campaign=people) |
 | [Mercury](https://warmada.com/companies/mercury?utm_source=github&utm_medium=list&utm_campaign=people) | Senior Recruiter - Technical | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | Nov 19 | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6266764004) · [Find the hiring manager](https://warmada.com/job/mercury-senior-recruiter-technical-a4e1976c-805b-44f3-95b5-7a74403e360b?utm_source=github&utm_medium=list&utm_campaign=people) |
