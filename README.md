@@ -1,6 +1,6 @@
 # US HR & Recruiting Jobs
 
-Open HR and recruiting roles at US employers: 141 HR and recruiting roles at 102 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=people).** Last updated 2026-12-05.
+Open HR and recruiting roles at US employers: 141 HR and recruiting roles at 102 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=people).** Last updated 2026-12-06.
 
 All 141 are listed below. Browse the newest on [warmada.com/jobs/people](https://warmada.com/jobs/people?utm_source=github&utm_medium=list&utm_campaign=people).
 
@@ -101,7 +101,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Flexport](https://warmada.com/companies/flexport?utm_source=github&utm_medium=list&utm_campaign=people) | Technical Recruiter | Los Angeles, California, United States | Dec 2 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8432561) · [Find the hiring manager](https://warmada.com/job/flexport-technical-recruiter-ac9231f1-6623-4e90-adab-7b90d6f387f4?utm_source=github&utm_medium=list&utm_campaign=people) |
 | [sweetgreen](https://warmada.com/companies/sweetgreen?utm_source=github&utm_medium=list&utm_campaign=people) | Compensation and Benefits Manager | Los Angeles, CA | Dec 1 | [Apply](https://careers.sweetgreen.com/jobs/8434350?gh_jid=8434350) · [Find the hiring manager](https://warmada.com/job/sweetgreen-compensation-and-benefits-manager-91f51bfe-cbc2-4543-90fa-879b87fcbc56?utm_source=github&utm_medium=list&utm_campaign=people) |
-| [GrayMatter Robotics](https://warmada.com/companies/graymatter-robotics?utm_source=github&utm_medium=list&utm_campaign=people) | People Partner, Office Admin | Los Angeles - HQ | Nov 24 | [Apply](https://jobs.ashbyhq.com/graymatter-robotics/b7fe63c4-f1d4-40eb-8f06-3e51f387952a) · [Find the hiring manager](https://warmada.com/job/graymatter-robotics-people-partner-office-admin-1c335882-2270-4c0d-b6eb-4b4a9da30ae1?utm_source=github&utm_medium=list&utm_campaign=people) |
+| GrayMatter Robotics | People Partner, Office Admin | Los Angeles - HQ | Nov 24 | [Apply](https://jobs.ashbyhq.com/graymatter-robotics/b7fe63c4-f1d4-40eb-8f06-3e51f387952a) · [Find the hiring manager](https://warmada.com/job/graymatter-robotics-people-partner-office-admin-1c335882-2270-4c0d-b6eb-4b4a9da30ae1?utm_source=github&utm_medium=list&utm_campaign=people) |
 
 ## Washington, DC (1)
 
